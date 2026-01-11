@@ -1,0 +1,33 @@
+name: toko_sepatu
+description: Aplikasi Pendataan Stok Toko Sepatu.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Icons
+  cupertino_icons: ^1.0.2
+
+  # Library Tugas (Database, Session, Launcher)
+  sqflite: ^2.3.0
+  path: ^1.9.0
+  shared_preferences: ^2.2.0
+  intl: ^0.18.1           # Untuk format Rupiah
+  url_launcher: ^6.2.0    # Untuk WhatsApp
+  image_picker: ^1.0.7    # <-- TAMBAHKAN INI UNTUK FOTO
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logo_sepatu.png
